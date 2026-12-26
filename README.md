@@ -23,6 +23,7 @@ interview practice mono-repo.
 | [3364-minimum-positive-sum-subarray](https://github.com/happysisyphus55/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/happysisyphus55/leetcode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/happysisyphus55/leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@ interview practice mono-repo.
 | ------- | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/happysisyphus55/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/happysisyphus55/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +80,7 @@ interview practice mono-repo.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/happysisyphus55/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,6 +88,7 @@ interview practice mono-repo.
 | [0056-merge-intervals](https://github.com/happysisyphus55/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/happysisyphus55/leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/happysisyphus55/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
