@@ -75,6 +75,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/happysisyphus55/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/happysisyphus55/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/happysisyphus55/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/happysisyphus55/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/happysisyphus55/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/happysisyphus55/leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -164,6 +165,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/happysisyphus55/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/happysisyphus55/leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
