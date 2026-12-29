@@ -9,6 +9,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/happysisyphus55/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/happysisyphus55/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/happysisyphus55/leetcode/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/happysisyphus55/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/happysisyphus55/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/happysisyphus55/leetcode/tree/main/0057-insert-interval/) | Medium |
@@ -98,6 +99,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/happysisyphus55/leetcode/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/happysisyphus55/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/happysisyphus55/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0217-contains-duplicate](https://github.com/happysisyphus55/leetcode/tree/main/0217-contains-duplicate/) | Easy |
@@ -166,6 +168,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/happysisyphus55/leetcode/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/happysisyphus55/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/happysisyphus55/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/happysisyphus55/leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
