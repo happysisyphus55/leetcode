@@ -23,6 +23,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/happysisyphus55/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/happysisyphus55/leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/happysisyphus55/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/happysisyphus55/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/happysisyphus55/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/happysisyphus55/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -52,6 +53,7 @@
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/happysisyphus55/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/happysisyphus55/leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +86,7 @@
 | [0049-group-anagrams](https://github.com/happysisyphus55/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/happysisyphus55/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/happysisyphus55/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/happysisyphus55/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/happysisyphus55/leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/happysisyphus55/leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -100,6 +103,7 @@
 | [0217-contains-duplicate](https://github.com/happysisyphus55/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/happysisyphus55/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/happysisyphus55/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
