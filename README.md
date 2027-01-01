@@ -21,6 +21,7 @@
 | [0347-top-k-frequent-elements](https://github.com/happysisyphus55/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/happysisyphus55/leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/happysisyphus55/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0704-binary-search](https://github.com/happysisyphus55/leetcode/tree/main/0704-binary-search/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/happysisyphus55/leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/happysisyphus55/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -215,6 +216,7 @@
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/happysisyphus55/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0278-first-bad-version](https://github.com/happysisyphus55/leetcode/tree/main/0278-first-bad-version/) | Easy |
+| [0704-binary-search](https://github.com/happysisyphus55/leetcode/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
