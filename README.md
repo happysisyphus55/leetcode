@@ -93,6 +93,7 @@
 | [0125-valid-palindrome](https://github.com/happysisyphus55/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/happysisyphus55/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0567-permutation-in-string](https://github.com/happysisyphus55/leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/happysisyphus55/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/happysisyphus55/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/happysisyphus55/leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -112,6 +113,7 @@
 | [0242-valid-anagram](https://github.com/happysisyphus55/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/happysisyphus55/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0567-permutation-in-string](https://github.com/happysisyphus55/leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/happysisyphus55/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/happysisyphus55/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/happysisyphus55/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
